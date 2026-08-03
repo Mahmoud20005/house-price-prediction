@@ -1,7 +1,9 @@
 # House Price Prediction - End-to-End ML Web App
 
-## Student Name
-* **Name:** Mahmoud Ibrahim Mahmoud
+## Team Members
+* **Mahmoud Ibrahim Mahmoud**
+* **Mohamed Hamdy Eissa**
+* **Abdelrahman Mohamed Taha**
 
 ## Overview
 This project is a complete end-to-end Machine Learning product, designed to predict real estate property prices in India based on various listing attributes, featuring a Jupyter Notebook for model training, a FastAPI backend, and a React + TypeScript frontend.
